@@ -21,8 +21,6 @@ React · TypeScript · GSAP · Three.js · FastAPI · LangGraph · Supabase
 
 ![Current Explore page with its editorial heading and Mount Fuji photograph](assets/readme/screens/explore.webp)
 
-![Explore's six-moods chapter combining large travel photographs, inset imagery, mood descriptions, and destination suggestions](assets/readme/screens/explore-moods.webp)
-
 TripVerse brings the conversation and the trip into the same workspace. Describe where you want to go, choose a guide, and either ask for a complete itinerary or build it one day at a time. Open the result in **Trip Studio** to move between the plan, sketchbook, map, and 3D route, with the budget close at hand.
 
 The interface takes its cues from printed travel journals: warm paper, fine rules, expressive serif headlines, handwritten notes, and photographs that carry the color.
